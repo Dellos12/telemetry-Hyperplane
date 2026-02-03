@@ -1,0 +1,26 @@
+# --- Binários e Modelos ---
+models/
+*.bin
+*.bin.md5
+*.params
+*.exe
+
+# --- openFrameworks ---
+telemetria/bin/
+telemetria/obj/
+telemetria/lib/
+telemetria/*.xcodeproj/
+telemetria/*.vcxproj*
+
+# --- Python & Ambientes ---
+__pycache__/
+*.pyc
+.env
+.venv
+anaconda3/
+ensaio_aimo/
+
+# --- Logs e Temporários ---
+nohup.out
+*.log
+.DS_Store
